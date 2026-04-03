@@ -1591,6 +1591,17 @@
       "optionD": "11",
       "correctAnswer": "B",
       "year": "2026"
+    },
+    {
+      "_id": "question_1775253673955",
+      "subject": "STAT 121",
+      "question": "A dataset has the following values:  2, 4, 6, 8, 10, What is the mean of the dataset?",
+      "optionA": "5",
+      "optionB": "6",
+      "optionC": "7",
+      "optionD": "8",
+      "correctAnswer": "B",
+      "year": "2025"
     }
   ]
 }
