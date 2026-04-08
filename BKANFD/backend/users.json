@@ -1419,6 +1419,19 @@
           ]
         }
       ]
+    },
+    {
+      "_id": "user_1775259795629",
+      "name": "KC STREET",
+      "email": "kc123@gmail.com",
+      "password": "$2a$10$vGrYp7bWadTlkxbaLlx8SeXbHjgOnzvhI3aMH615IrCZbaDyqaBoG",
+      "activationPin": "6V2MIQBC",
+      "examYear": 2026,
+      "subjects": [
+        "STAT 121",
+        "STAT 111"
+      ],
+      "createdAt": "2026-04-03T23:43:15.629Z"
     }
   ]
 }

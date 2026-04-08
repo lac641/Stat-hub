@@ -5,15 +5,7 @@
       "content": "Variance is a measure of how spread out a set of data values is from the mean (average). It shows how much the values differ from the mean on average.\r\n\r\nIf the variance is small, the data points are close to the mean.\r\nIf the variance is large, the data points are widely spread out.\r\n\r\nIt is calculated by:\r\n\r\nFinding the mean\r\nSubtracting the mean from each value\r\nSquaring the differences\r\nFinding the average of those squared differences\r\n\r\nVariance is important because it helps us understand the consistency and variability of data.",
       "subject": "STAT 111",
       "createdBy": "admin@statscbt.com",
-      "images": [
-        {
-          "filename": "1775254155255-439296441.png",
-          "originalName": "Screenshot 2025-01-06 184915.png",
-          "path": "C:\\Users\\leo lawrence\\Desktop\\JAMB CBT APP\\BKANFD\\backend\\uploads\\1775254155255-439296441.png",
-          "mimetype": "image/png",
-          "size": 1789149
-        }
-      ],
+      "images": [],
       "_id": "1775210109938",
       "updatedAt": "2026-04-03T22:09:15.285Z"
     }
