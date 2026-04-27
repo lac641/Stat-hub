@@ -65,29 +65,71 @@ exports.getDashboardStats = async (req, res) => {
 
 // Generate activation pins
 exports.generatePins = async (req, res) => {
-  const { count } = req.body;
-  const pins = [];
+  let { count } = req.body;
 
-  for (let i = 0; i < count; i++) {
-    const pinCode = Math.random().toString(36).substring(2, 10).toUpperCase();
-    pins.push({ pinCode, status: 'unused', usedBy: null, dateUsed: null });
+  // ✅ Validate count
+  count = Number(count);
+
+  if (!count || count < 1) {
+    return res.status(400).json({ message: 'Invalid pin count' });
   }
 
+  if (count > 200) {
+    return res.status(400).json({ message: 'Maximum 200 pins allowed at once' });
+  }
+
+  // ✅ Helper to generate pin
+  const generatePinCode = () =>
+    Math.random().toString(36).substring(2, 10).toUpperCase();
+
   try {
+    // ✅ If MongoDB is connected
     if (mongoose.connection.readyState === 1) {
-      await ActivationPin.insertMany(pins);
+      const batchSize = 50;
+
+      for (let i = 0; i < count; i += batchSize) {
+        const batch = [];
+
+        for (let j = 0; j < batchSize && i + j < count; j++) {
+          batch.push({
+            pinCode: generatePinCode(),
+            status: 'unused',
+            usedBy: null,
+            dateUsed: null,
+          });
+        }
+
+        await ActivationPin.insertMany(batch);
+      }
+
       return res.json({ message: `${count} pins generated successfully` });
     }
 
-    // Fallback mode: save pins into pins.json
+    // ✅ Fallback mode (JSON file)
     const existingPins = loadPinsFromJson();
-    const mergedPins = existingPins.concat(pins);
+    const newPins = [];
+
+    for (let i = 0; i < count; i++) {
+      newPins.push({
+        pinCode: generatePinCode(),
+        status: 'unused',
+        usedBy: null,
+        dateUsed: null,
+      });
+    }
+
+    const mergedPins = existingPins.concat(newPins);
     savePinsToJson(mergedPins);
 
-    return res.json({ message: `${count} pins generated successfully (fallback file mode)` });
+    return res.json({
+      message: `${count} pins generated successfully (fallback file mode)`,
+    });
+
   } catch (err) {
     console.error('Generate pins error:', err);
-    res.status(500).json({ message: 'Server error' });
+    return res.status(500).json({
+      message: err.message || 'Server error while generating pins',
+    });
   }
 };
 

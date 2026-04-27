@@ -1432,6 +1432,144 @@
         "STAT 111"
       ],
       "createdAt": "2026-04-03T23:43:15.629Z"
+    },
+    {
+      "_id": "user_1776812224232",
+      "name": "Sharon Ifeanyi",
+      "email": "sharonifeanyi123@gmail.com",
+      "password": "$2a$10$t3.jgoXtQ4P2nIr8iILeJOdF/ylfihd3baZDg1mvN57cQkMAuT.eC",
+      "activationPin": "Q2B1MLYF",
+      "examYear": 2026,
+      "subjects": [
+        "STAT 121",
+        "STAT 111"
+      ],
+      "createdAt": "2026-04-21T22:57:04.232Z",
+      "scoreHistory": [
+        {
+          "subject": "STAT 111",
+          "score": 100,
+          "totalQuestions": 3,
+          "date": "2026-04-21T23:03:45.814Z",
+          "examDetails": [
+            {
+              "question": "The mean of the numbers 2, 4, 6, 8 is:",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "8"
+              ],
+              "correctAnswer": 1,
+              "userAnswer": 1,
+              "isCorrect": true
+            },
+            {
+              "question": "Find the median of: 3, 7, 9, 11, 15",
+              "options": [
+                "7",
+                "9",
+                "10",
+                "11"
+              ],
+              "correctAnswer": 1,
+              "userAnswer": 1,
+              "isCorrect": true
+            },
+            {
+              "question": "The mode is the:",
+              "options": [
+                "Middle value",
+                "Average value",
+                "Most frequent value",
+                "Largest value"
+              ],
+              "correctAnswer": 2,
+              "userAnswer": 2,
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "subject": "STAT 121",
+          "score": 0,
+          "totalQuestions": 1,
+          "date": "2026-04-22T18:33:31.815Z",
+          "examDetails": [
+            {
+              "question": "A dataset has the following values:  2, 4, 6, 8, 10, What is the mean of the dataset?",
+              "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "correctAnswer": 1,
+              "userAnswer": null,
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_id": "user_1776883407637",
+      "name": "Mario",
+      "email": "satomic73@gmail.com",
+      "password": "$2a$10$lwS.qVl0q4kRsKmOKUvXQ.ltCQbuxTWgkZIZnzPmMm05ws0x0SXDW",
+      "activationPin": "T20XUP74",
+      "examYear": 2026,
+      "subjects": [
+        "STAT 121",
+        "STAT 111"
+      ],
+      "createdAt": "2026-04-22T18:43:27.637Z",
+      "scoreHistory": [
+        {
+          "subject": "STAT 111",
+          "score": 100,
+          "totalQuestions": 3,
+          "date": "2026-04-22T18:45:15.848Z",
+          "examDetails": [
+            {
+              "question": "The mean of the numbers 2, 4, 6, 8 is:",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "8"
+              ],
+              "correctAnswer": 1,
+              "userAnswer": 1,
+              "isCorrect": true
+            },
+            {
+              "question": "Find the median of: 3, 7, 9, 11, 15",
+              "options": [
+                "7",
+                "9",
+                "10",
+                "11"
+              ],
+              "correctAnswer": 1,
+              "userAnswer": 1,
+              "isCorrect": true
+            },
+            {
+              "question": "The mode is the:",
+              "options": [
+                "Middle value",
+                "Average value",
+                "Most frequent value",
+                "Largest value"
+              ],
+              "correctAnswer": 2,
+              "userAnswer": 2,
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }

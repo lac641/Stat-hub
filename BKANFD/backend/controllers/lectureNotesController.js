@@ -250,6 +250,7 @@ exports.deleteNoteImage = async (req, res) => {
     if (fs.existsSync(imagePath)) {
       fs.unlinkSync(imagePath);
     }
+
     note.images.splice(imageIndex, 1);
     saveNotesToJson(notes);
 
